@@ -1,0 +1,14 @@
+[project]
+name = "the-skool-micaela-egger"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "pandas>=3.1.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+]
