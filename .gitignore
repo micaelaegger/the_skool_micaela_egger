@@ -1,0 +1,6 @@
+PLAN.md
+*.serena
+lab_description.pdf
+.venv/
+*.duckdb
+.DS_Store
