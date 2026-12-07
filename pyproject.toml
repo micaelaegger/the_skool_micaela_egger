@@ -11,4 +11,5 @@ dependencies = [
 dev = [
     "ipykernel>=7.4.0",
     "jupyter>=1.1.1",
+    "sqlfluff>=4.6.0",
 ]
