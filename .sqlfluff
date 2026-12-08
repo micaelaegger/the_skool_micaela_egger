@@ -1,2 +1,4 @@
 [sqlfluff]
 dialect = duckdb
+# CP02: column names from the Excel file are capitalised, our own names are lowercase
+exclude_rules = CP02
