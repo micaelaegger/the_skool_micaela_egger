@@ -46,10 +46,28 @@ WHERE Beslut = 'Avslag' AND Utbildningsområde = 'Data/IT'
 GROUP BY Utbildningsnamn
 ORDER BY num_rejected DESC;
 
--- 1f: Number of APPROVED applications per education provider and education name, within Data/IT
+-- 1f
+SELECT
+    "Utbildningsanordnare administrativ enhet" AS provider,
+    Utbildningsnamn,
+    COUNT(*) AS num_approved
+FROM applications
+WHERE Beslut = 'Beviljad' AND Utbildningsområde = 'Data/IT'
+GROUP BY provider, Utbildningsnamn
+ORDER BY num_approved DESC;
 
 
--- 1g: Top 5 counties by number of approved applications
+-- 1g
+-- 'Flera kommuner' is not a county, it means the education runs in several
+-- municipalities. Those are excluded here (the real counties are in Tabell 4).
+SELECT
+    Län,
+    COUNT(*) AS num_approved
+FROM applications
+WHERE Beslut = 'Beviljad' AND Län != 'Flera kommuner'
+GROUP BY Län
+ORDER BY num_approved DESC
+LIMIT 5;
 
 
 -- 1h: Share of distance and share of on-site educations within each education area
