@@ -7,3 +7,4 @@ lab_description.pdf
 *.duckdb.wal
 __pycache__/
 .ipynb_checkpoints/
+.env
