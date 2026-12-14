@@ -30,8 +30,9 @@ ORDER BY approval_rank, num_applications DESC;
 -- Question 2 (set operation):
 -- In which counties was no new Data/IT programme approved?
 -- Why this matters for The Skool:
--- No new Data/IT programmes will start there, so The Skool may face less
--- competition. It can also mean MYH sees no need there, so it is worth checking.
+-- MYH approves programmes where employers in the region need the skills.
+-- No approvals in a county likely means MYH saw no clear demand there, so
+-- The Skool should only apply there if it can show strong local demand.
 --
 -- EXCEPT: all counties, minus counties with an approved Data/IT programme.
 -- 'Flera kommuner' is excluded.
